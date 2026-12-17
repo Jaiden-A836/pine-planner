@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pine-planner"
+version = "0.1.0"
+description = "Pine Planner is a workflow helper built in Rust that keeps a list of Inventory Log in a Tab-Separated Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+pine-planner = "pine_planner.__main__:main"
+
+[tool.setuptools]
+packages = ["pine_planner"]

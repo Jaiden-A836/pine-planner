@@ -1,0 +1,83 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pine Planner",
+    "slug": "pine-planner",
+    "genre": "workflow",
+    "seed": 211872087,
+    "os_target": "macos",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "inventory_log",
+        "name": "Inventory Log",
+        "desc": "Local item quantity and location catalog"
+      },
+      "query": {
+        "slot": "query",
+        "id": "priority_sort",
+        "name": "Priority Sorter",
+        "desc": "Rank entries by urgency or count"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "compact",
+        "name": "Compact",
+        "desc": "Dense layout for people who like to see more",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "8px",
+          "radius": "6px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 23,
+      "list_limit": 62,
+      "tag_max": 15,
+      "title_max": 95,
+      "tone_shift": 1
+    },
+    "description": "Pine Planner is a workflow helper built in Rust that keeps a list of Inventory Log in a Tab-Separated Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "346ed9534b78612741eec958e0aa19e896ef17ba1efe687a90c23394e1214ad0",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "pine_planner/__init__.py",
+    "pine_planner/__main__.py",
+    "pine_planner/store.py",
+    "pine_planner/ui.py",
+    "tests/test_store.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
